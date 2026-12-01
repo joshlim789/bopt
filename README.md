@@ -1,9 +1,9 @@
-# BOPT: Bayesian imputation for CATE estimation under missing binary treatments
+# BOPT: Bayesian imputation for conditional average treatment effect estimation with missing binary treatments
 
 Code for
 
-> Lim, J. and Reiter, J. P. *Bayesian Imputation for CATE Estimation Under
-> Missing Binary Treatments.* arXiv preprint (link to follow).
+> Lim, J. and Reiter, J. P. *Bayesian Imputation for Conditional Average Treatment
+> Effect Estimation with Missing Binary Treatments.* arXiv preprint (link to follow).
 
 BOPT is a Gibbs sampler that combines a BART outcome surface (B), outcome-assisted
 imputation of missing treatments (O; Feldman and Reiter, 2026) and a probit
