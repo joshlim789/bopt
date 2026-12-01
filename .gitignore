@@ -1,0 +1,22 @@
+# Never commit data or results. MIMIC-IV is credentialed and must not be
+# redistributed; NLSY extracts are large and regenerable from the tagsets.
+*.rds
+!data/test_set_n500_split.rds
+*.csv
+*.csv.gz
+*.dat
+applied/data/
+applied/nlsy/raw/
+semisynthetic/data/
+results/
+results_*/
+applied/results*/
+semisynthetic/results*/
+summary*/
+semisynthetic/summary*/
+logs/
+
+.Rhistory
+.RData
+.Rproj.user/
+.DS_Store
