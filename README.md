@@ -3,7 +3,8 @@
 Code for
 
 > Lim, J. and Reiter, J. P. *Bayesian Imputation for Conditional Average Treatment
-> Effect Estimation with Missing Binary Treatments.* arXiv preprint (link to follow).
+> Effect Estimation with Missing Binary Treatments.* arXiv:2612.04553.
+> <https://arxiv.org/abs/2612.04553>
 
 BOPT is a Gibbs sampler that combines a BART outcome surface (B), outcome-assisted
 imputation of missing treatments (O; Feldman and Reiter, 2026) and a probit
@@ -98,3 +99,18 @@ Rscript 07_imputation_diagnostics.R --indir ../results_nlsy_icin   # Appendix di
 ## License
 
 MIT; see `LICENSE`.
+
+## Citation
+
+```bibtex
+@misc{lim2026bopt,
+  author        = {Lim, Joshua and Reiter, Jerome P.},
+  title         = {Bayesian Imputation for Conditional Average Treatment Effect
+                   Estimation with Missing Binary Treatments},
+  year          = {2026},
+  eprint        = {2612.04553},
+  archivePrefix = {arXiv},
+  primaryClass  = {stat.ME},
+  url           = {https://arxiv.org/abs/2612.04553}
+}
+```
